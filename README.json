@@ -208,7 +208,7 @@
                     "open_issues": 25,
                     "owner": "sarabander",
                     "repo": "sicp",
-                    "stars": 4527,
+                    "stars": 4528,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:50.744Z"
@@ -243,7 +243,7 @@
                     "open_issues": 43,
                     "owner": "yandexdataschool",
                     "repo": "Practical_RL",
-                    "stars": 6627,
+                    "stars": 6626,
                     "topics": [
                       "course-materials",
                       "deep-learning",
@@ -272,7 +272,7 @@
                 "open_issues": 43,
                 "owner": "yandexdataschool",
                 "repo": "Practical_RL",
-                "stars": 6627,
+                "stars": 6626,
                 "topics": [
                   "course-materials",
                   "deep-learning",
@@ -310,7 +310,7 @@
                     "open_issues": 12,
                     "owner": "oxford-cs-deepnlp-2017",
                     "repo": "lectures",
-                    "stars": 15848,
+                    "stars": 15845,
                     "topics": [
                       "deep-learning",
                       "machine-learning",
@@ -344,7 +344,7 @@
                     "open_issues": 85,
                     "owner": "chiphuyen",
                     "repo": "stanford-tensorflow-tutorials",
-                    "stars": 10370,
+                    "stars": 10369,
                     "topics": [
                       "chatbot",
                       "course-materials",
@@ -379,11 +379,11 @@
                     "id": 102973646,
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T19:53:39Z",
+                    "last_commit": "2026-11-29T06:09:30Z",
                     "open_issues": 302,
                     "owner": "fastai",
                     "repo": "fastai",
-                    "stars": 28283,
+                    "stars": 28284,
                     "topics": [
                       "colab",
                       "deep-learning",
@@ -420,7 +420,7 @@
                     "open_issues": 299,
                     "owner": "torch",
                     "repo": "torch7",
-                    "stars": 9142,
+                    "stars": 9143,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:50.744Z"
@@ -760,7 +760,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:20:52.576Z",
+    "last_updated": "2026-11-29T20:42:38.106Z",
     "original_repository_info": {
       "archived": false,
       "description": ":books: List of awesome university courses for learning Computer Science!",
@@ -772,7 +772,7 @@
       "open_issues": 67,
       "owner": "prakhar1989",
       "repo": "awesome-courses",
-      "stars": 73233,
+      "stars": 73258,
       "topics": [
         "awesome",
         "awesome-list",
